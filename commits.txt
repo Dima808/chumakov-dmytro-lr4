@@ -1,0 +1,10 @@
+46aba2d Revert "Add paragraph to index.html"
+c6b6595 Add paragraph to index.html
+120fbe3 Resolve merge conflict
+ef46c79 Update heading text on main
+e6bccd8 Change heading text
+13237e6 Merge pull request #1 from Dima808/feature-style
+944c5d2 Add Test File 2 Chumakov
+502eba3 Add test file Chumakov
+732475e Add blue CSS style to heading
+e594a9c Add initial HTML file
